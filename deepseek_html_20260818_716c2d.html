@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gluten free Lab – меню</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Segoe UI',Roboto,sans-serif; background:#f8f9fa; padding:20px; color:#1e2a2e; }
+        .container { max-width:1280px; margin:0 auto; background:#fff; border-radius:28px; box-shadow:0 20px 40px rgba(0,0,0,0.08); padding:40px 30px; }
+        .header { text-align:center; margin-bottom:40px; border-bottom:3px solid #2e7d32; padding-bottom:20px; }
+        .brand { font-size:2.8rem; font-weight:700; color:#2e7d32; letter-spacing:2px; }
+        .brand-sub { font-size:1.2rem; color:#2e7d32; background:#e8f5e9; display:inline-block; padding:6px 24px; border-radius:40px; margin-top:8px; font-weight:600; }
+        .badge { background:#2e7d32; color:#fff; padding:6px 18px; border-radius:30px; font-size:0.9rem; font-weight:600; display:inline-block; margin-top:12px; }
+        .category { margin-top:40px; }
+        .category-title { font-size:1.8rem; font-weight:600; border-left:6px solid #2e7d32; padding-left:18px; margin-bottom:20px; background:#f1f8e9; border-radius:0 12px 12px 0; line-height:1.4; }
+        .table-wrap { overflow-x:auto; border-radius:16px; box-shadow:0 4px 12px rgba(0,0,0,0.04); }
+        table { width:100%; border-collapse:collapse; font-size:0.95rem; min-width:700px; }
+        th { background:#f1f8e9; font-weight:600; padding:14px 12px; text-align:left; border-bottom:2px solid #c8e6c9; white-space:nowrap; }
+        td { padding:12px 12px; border-bottom:1px solid #e0e0e0; vertical-align:top; }
+        tr:last-child td { border-bottom:none; }
+        .item-name { font-weight:600; white-space:nowrap; }
+        .price { font-weight:600; color:#2e7d32; white-space:nowrap; }
+        @media (max-width:600px) { .container { padding:20px 12px; } .brand { font-size:2rem; } .category-title { font-size:1.4rem; } table { font-size:0.8rem; min-width:500px; } th,td { padding:8px 6px; } }
+        @media (max-width:420px) { .brand { font-size:1.6rem; } table { font-size:0.7rem; min-width:400px; } }
+        .footer { margin-top:40px; padding-top:20px; border-top:2px solid #e8f5e9; text-align:center; font-size:0.95rem; color:#2e7d32; }
+        .footer strong { display:block; font-size:1.1rem; margin-bottom:6px; }
+        .note { background:#e8f5e9; padding:16px 20px; border-radius:16px; margin:24px 0 0; font-size:0.95rem; border-left:5px solid #2e7d32; }
+        .note strong { color:#2e7d32; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="brand">Gluten free Lab</div>
+        <div class="brand-sub">🌱 без глютена · без лактозы</div>
+        <div class="badge">✅ подходит для людей с целиакией</div>
+    </div>
+
+    <!-- СУПЫ -->
+    <div class="category"><div class="category-title">🍲 Супы</div><div class="table-wrap"><table><thead><tr><th>Наименование</th><th>Цена (₽)</th><th>Вес (г)</th><th>Белки</th><th>Жиры</th><th>Углеводы</th><th>Ккал</th></tr></thead><tbody>
+    <tr><td class="item-name">Тыквенный суп‑пюре</td><td class="price">550</td><td>275</td><td>3.0</td><td>5.0</td><td>25.0</td><td>170</td></tr>
+    <tr><td class="item-name">Фасолевый суп‑крем</td><td class="price">650</td><td>275</td><td>8.0</td><td>2.5</td><td>32.0</td><td>190</td></tr>
+    <tr><td class="item-name">Гаспачо</td><td class="price">650</td><td>275</td><td>3.0</td><td>12.0</td><td>18.0</td><td>200</td></tr>
+    </tbody></table></div></div>
+
+    <!-- СУХАРИ -->
+    <div class="category"><div class="category-title">🥖 Сухари и панировка</div><div class="table-wrap"><table><thead><tr><th>Наименование</th><th>Цена (₽)</th><th>Вес (г)</th><th>Белки</th><th>Жиры</th><th>Углеводы</th><th>Ккал</th></tr></thead><tbody>
+    <tr><td class="item-name">Панировка из хлеба №1</td><td class="price">350</td><td>100</td><td>4.8</td><td>5.4</td><td>34.9</td><td>207</td></tr>
+    <tr><td class="item-name">Сухари из хлеба на закваске (чеснок, масло)</td><td class="price">350</td><td>100</td><td>3.9</td><td>19.9</td><td>25.7</td><td>298</td></tr>
+    <tr><td class="item-name">Чесночные сухарики (хлеб №1)</td><td class="price">350</td><td>100</td><td>5.1</td><td>22.9</td><td>36.1</td><td>371</td></tr>
+    </tbody></table></div></div>
+
+    <!-- ХЛЕБ -->
+    <div class="category"><div class="category-title">🍞 Хлебобулочные изделия</div><div class="table-wrap"><table><thead><tr><th>Наименование</th><th>Цена (₽)</th><th>Вес (г)</th><th>Белки</th><th>Жиры</th><th>Углеводы</th><th>Ккал</th></tr></thead><tbody>
+    <tr><td class="item-name">Льняной хлеб</td><td class="price">295</td><td>230</td><td>5.3</td><td>3.6</td><td>36.1</td><td>204</td></tr>
+    <tr><td class="item-name">Хлеб №1 (формовой)</td><td class="price">320</td><td>290</td><td>7.9</td><td>8.8</td><td>57.1</td><td>343</td></tr>
+    <tr><td class="item-name">Кукурузный багет</td><td class="price">305</td><td>280</td><td>6.5</td><td>3.0</td><td>65.0</td><td>320</td></tr>
+    <tr><td class="item-name">Булочки из зелёной гречки</td><td class="price">90</td><td>60</td><td>4.0</td><td>2.5</td><td>30.0</td><td>160</td></tr>
+    <tr><td class="item-name">Булка для гамбургера</td><td class="price">175</td><td>132</td><td>5.0</td><td>6.0</td><td>35.0</td><td>220</td></tr>
+    </tbody></table></div></div>
+
+    <!-- ПИЦЦА -->
+    <div class="category"><div class="category-title">🍕 Пицца</div><div class="table-wrap"><table><thead><tr><th>Наименование</th><th>Цена (₽)</th><th>Вес (г)</th><th>Белки</th><th>Жиры</th><th>Углеводы</th><th>Ккал</th></tr></thead><tbody>
+    <tr><td class="item-name">Основа для пиццы (упак. 2 шт)</td><td class="price">900</td><td>500</td><td>10.0</td><td>16.0</td><td>140.0</td><td>760</td></tr>
+    <tr><td class="item-name">Пицца Маргарита</td><td class="price">990</td><td>350</td><td>18.0</td><td>22.0</td><td>80.0</td><td>580</td></tr>
+    <tr><td class="item-name">Пицца с курицей</td><td class="price">1250</td><td>380</td><td>28.0</td><td>25.0</td><td>85.0</td><td>660</td></tr>
+    <tr><td class="item-name">Пицца с индейкой</td><td class="price">1390</td><td>380</td><td>26.0</td><td>28.0</td><td>85.0</td><td>680</td></tr>
+    </tbody></table></div></div>
+
+    <!-- ПОЛУФАБРИКАТЫ -->
+    <div class="category"><div class="category-title">🥟 Полуфабрикаты</div><div class="table-wrap"><table><thead><tr><th>Наименование</th><th>Цена (₽)</th><th>Вес (г)</th><th>Белки</th><th>Жиры</th><th>Углеводы</th><th>Ккал</th></tr></thead><tbody>
+    <tr><td class="item-name">Пельмени с индейкой (уп. 250 г)</td><td class="price">650</td><td>250</td><td>18.0</td><td>12.0</td><td>50.0</td><td>380</td></tr>
+    <tr><td class="item-name">Котлета для бургера (уп. 2 шт, 240 г)</td><td class="price">550</td><td>240</td><td>18.0</td><td>15.0</td><td>8.0</td><td>250</td></tr>
+    </tbody></table></div></div>
+
+    <!-- БЛИНЫ -->
+    <div class="category"><div class="category-title">🥞 Блины</div><div class="table-wrap"><table><thead><tr><th>Наименование</th><th>Цена (₽)</th><th>Вес (г)</th><th>Белки</th><th>Жиры</th><th>Углеводы</th><th>Ккал</th></tr></thead><tbody>
+    <tr><td class="item-name">Блин без начинки</td><td class="price">100</td><td>80</td><td>4.5</td><td>5.0</td><td>35.0</td><td>210</td></tr>
+    <tr><td class="item-name">Блин с курицей</td><td class="price">250</td><td>130</td><td>18.0</td><td>15.0</td><td>35.0</td><td>360</td></tr>
+    <tr><td class="item-name">Блин с фаршем</td><td class="price">275</td><td>135</td><td>16.0</td><td>18.0</td><td>32.0</td><td>370</td></tr>
+    </tbody></table></div></div>
+
+    <!-- ДЕСЕРТЫ -->
+    <div class="category"><div class="category-title">🍰 Десерты</div><div class="table-wrap"><table><thead><tr><th>Наименование</th><th>Цена (₽)</th><th>Вес (г)</th><th>Белки</th><th>Жиры</th><th>Углеводы</th><th>Ккал</th></tr></thead><tbody>
+    <tr><td class="item-name">Заварное кольцо с малиной</td><td class="price">465</td><td>132</td><td>4.0</td><td>20.0</td><td>30.0</td><td>320</td></tr>
+    <tr><td class="item-name">Заварное кольцо с шоколадным кремом</td><td class="price">465</td><td>111</td><td>4.5</td><td>22.0</td><td>28.0</td><td>330</td></tr>
+    <tr><td class="item-name">Пирожное «Павлова»</td><td class="price">365</td><td>86</td><td>5.5</td><td>7.0</td><td>8.0</td><td>115</td></tr>
+    <tr><td class="item-name">Бенто‑торт «Медовик»</td><td class="price">1100</td><td>500</td><td>12.0</td><td>35.0</td><td>120.0</td><td>850</td></tr>
+    <tr><td class="item-name">Бенто‑торт «Апельсиновый»</td><td class="price">1450</td><td>310</td><td>8.4</td><td>70.0</td><td>126.0</td><td>1180</td></tr>
+    <tr><td class="item-name">Бенто‑торт «Черный лес» (с малиной)</td><td class="price">1600</td><td>330</td><td>5.0</td><td>18.0</td><td>42.0</td><td>360</td></tr>
+    <tr><td class="item-name">Бенто‑торт «Черный лес» (с вишней)</td><td class="price">1600</td><td>330</td><td>5.0</td><td>18.0</td><td>44.0</td><td>380</td></tr>
+    <tr><td class="item-name">Торт «Шведский миндальный» (кусок 100 г)</td><td class="price">420</td><td>100</td><td>8.5</td><td>20.3</td><td>47.3</td><td>406</td></tr>
+    <tr><td class="item-name">Эклер классический</td><td class="price">350</td><td>60</td><td>2.5</td><td>12.0</td><td>18.0</td><td>190</td></tr>
+    <tr><td class="item-name">Эклер с шоколадной глазурью</td><td class="price">450</td><td>72</td><td>3.0</td><td>18.0</td><td>22.0</td><td>260</td></tr>
+    <tr><td class="item-name">Имбирное печенье</td><td class="price">250</td><td>75</td><td>2.1</td><td>6.0</td><td>41.5</td><td>235</td></tr>
+    <tr><td class="item-name">Медовое печенье</td><td class="price">240</td><td>75</td><td>2.0</td><td>6.0</td><td>40.5</td><td>232</td></tr>
+    <tr><td class="item-name">Малиновая тарталетка</td><td class="price">435</td><td>100</td><td>4.2</td><td>18.5</td><td>42.0</td><td>352</td></tr>
+    <tr><td class="item-name">Имбирные пряники</td><td class="price">380</td><td>120</td><td>5.0</td><td>8.0</td><td>55.0</td><td>330</td></tr>
+    <tr><td class="item-name">Печенье Sun shine</td><td class="price">215</td><td>70</td><td>2.9</td><td>13.7</td><td>34.7</td><td>271</td></tr>
+    <tr><td class="item-name">Лимонная меренга</td><td class="price">390</td><td>120</td><td>5.0</td><td>15.0</td><td>45.0</td><td>340</td></tr>
+    <tr><td class="item-name">Трюфельная картошка</td><td class="price">395</td><td>63</td><td>3.0</td><td>15.0</td><td>30.0</td><td>270</td></tr>
+    </tbody></table></div></div>
+
+    <!-- ПАШТЕТЫ -->
+    <div class="category"><div class="category-title">🥫 Паштеты</div><div class="table-wrap"><table><thead><tr><th>Наименование</th><th>Цена (₽)</th><th>Вес (г)</th><th>Белки</th><th>Жиры</th><th>Углеводы</th><th>Ккал</th></tr></thead><tbody>
+    <tr><td class="item-name">Паштет из куриной печени</td><td class="price">420</td><td>125</td><td>20.0</td><td>12.0</td><td>8.0</td><td>220</td></tr>
+    </tbody></table></div></div>
+
+    <div class="note"><strong>✅ Вся продукция не содержит глютен и лактозу</strong> – безопасна для людей с целиакией и непереносимостью молочного белка.</div>
+    <div class="footer"><strong>Gluten free Lab</strong><span style="display:block; margin-top:4px;">📞 +7 (XXX) XXX-XX-XX &nbsp;|&nbsp; 📧 info@glutenfree-lab.ru</span><span style="display:block; font-size:0.8rem; color:#2e7d32; margin-top:6px;">© 2026 – Все права защищены</span></div>
+</div>
+</body>
+</html>
